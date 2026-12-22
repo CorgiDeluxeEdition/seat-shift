@@ -8,7 +8,7 @@ Seat Shift
 
 Last updated 2026-12-22
 
-<strong>In short:</strong> guest lists and seating plans are stored on your device. Seat Shift does not ask for your contacts, camera or photos, and the developer never receives your guest list.
+<strong>In short:</strong> guest lists and seating plans are stored on your device and in your own device backup. They go to your iCloud only if you turn on sync, and files you export go where you send them. Seat Shift does not ask for your contacts, camera or photos, and the developer never receives your guest list.
 
 ### What the app uses
 
@@ -16,7 +16,7 @@ Seat Shift stores your seating tables, seats, guest names, assignments, revision
 
 ### Notes, backups and printing
 
-Private guest notes are left out of printed packets and iCloud sync. If you back up your device with iCloud or a computer, Apple’s device backup includes the app’s files, notes among them. A JSON backup includes your tables, guests (including notes), revisions, appearance and defaults; it leaves your device only when you choose to share it. Restore replaces your current plan and notes. The reprint PDF holds only the tables that changed and an updated A to Z list, without notes.
+Private guest notes are never printed and never synced. If you back up your device with iCloud or a computer, Apple’s device backup includes the app’s files, notes among them. A JSON backup includes your tables, guests (including notes), revisions, appearance and defaults; it leaves your device only when you choose to share it. Restore replaces your current plan and notes. The reprint PDF holds only the tables that changed and an updated A to Z list, without notes.
 
 ### Optional private iCloud sync
 
