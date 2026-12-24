@@ -6,25 +6,33 @@
 
 Seat Shift
 
-Last updated 2026-12-22
+Last updated 2026-12-23
 
-<strong>In short:</strong> guest lists and seating plans are stored on your device and in your own device backup. They go to your iCloud only if you turn on sync, and files you export go where you send them. Seat Shift does not ask for your contacts, camera or photos, and the developer never receives your guest list.
+<strong>In short:</strong> guest lists and seating plans are stored on your device and in your own device backup. They go to your iCloud only if you turn on sync, and files you export go where you send them. Seat Shift asks for no permission, and the developer never receives your guest list.
 
-### What the app uses
+### What the app keeps
 
-Seat Shift stores your seating tables, seats, guest names, assignments, revisions, appearance preferences and table defaults in a file on your device. Private guest notes are stored there too. The app requests no access to contacts, camera, microphone or photos.
+Seat Shift stores your tables and seats, guest names, dishes, pinned seats, who should sit apart or together, private notes, earlier layouts, and your choices for colors, paper and place cards in files on your device. It also remembers what you printed last, to know what changed since, and counts how often you finished something, so that Apple’s question for a rating comes rarely. There is no app account, advertising, tracking or analytics.
+
+If you choose <strong>From Contacts</strong>, Apple’s own picker opens. Only the names of the people you tap are added to your guest list, on your device (and in your iCloud only if you turn on sync). The app never sees the rest of your contacts. A guest list you import is read on your device.
 
 ### Notes, backups and printing
 
-Private guest notes are never printed and never synced. If you back up your device with iCloud or a computer, Apple’s device backup includes the app’s files, notes among them. A JSON backup includes your tables, guests (including notes), revisions, appearance and defaults; it leaves your device only when you choose to share it. Restore replaces your current plan and notes. The reprint PDF holds only the tables that changed and an updated A to Z list, without notes.
+Private notes, and who should sit apart or together, are never printed and never synced. If you back up your device with iCloud or a computer, Apple’s device backup includes the app’s files, notes among them. A backup file from Settings holds the whole plan: tables, guests with their notes, who should sit apart or together, dishes, earlier layouts and colors. It leaves your device only when you share it. Restoring one replaces your current plan. The CSV file you export includes private notes; the app says so beside the button. The PDF of what changed holds only the changed tables and a new A to Z list, without notes. The kitchen sheet holds no names. At the door, guests see names, tables and chairs, and nothing else.
 
-### Optional private iCloud sync
+### Optional sync with your own iCloud
 
-Private iCloud sync is off by default and turns on only when you consent. It syncs tables, guests, names, revisions, table defaults, appearance preferences and deletion markers to your own private iCloud container; guest notes, selection and destination are not synced. If your Apple Account changes, the app asks again before syncing. An unfinished iCloud deletion can be retried from About &amp; Privacy. The developer does not operate a server or receive synced data.
+Sync is off until you turn it on, with Full Access. Then your tables, guests and their names, pinned seats, dishes, earlier layouts, table defaults and colors are kept in your own private iCloud, with marks for what was deleted. Notes, and who should sit apart or together, stay on the device. The developer runs no server and receives nothing. If your Apple Account changes, sync goes off and asks again.
+
+So that edits from several devices come together, even when one of them was offline, the plan in your iCloud carries a random short name and a count for each of your devices. While sync is on, the app also keeps the state of the last sync on this device, and a copy of it in your own device backup, so that a new phone can go on from there. Earlier wordings of records you changed stay on this device alone, for up to 60 days.
 
 ### Keeping and deleting data
 
-Delete all saved data removes local tables, guests, notes, revisions and temporary exports from this device without a purchase. When an iCloud copy exists, deletion can also remove it; an unfinished iCloud deletion can be retried even without Full Access, or canceled with Keep iCloud Copy. Purchases are handled by Apple through the App Store; Restore Purchases is available in Settings and About &amp; Privacy. Seat Shift works offline.
+Everything stays until you delete it. <strong>About &amp; Privacy → Delete all saved data</strong> removes tables, guests, notes, earlier layouts and files made for sharing from this device, without a purchase. If there is a copy in iCloud, it can be deleted too. When that cannot be finished, the app offers to try again, or you choose Keep iCloud Copy. Files you exported earlier stay where you put them.
+
+Apple handles purchases and restores.
+
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
 
 ### This website and support
 
